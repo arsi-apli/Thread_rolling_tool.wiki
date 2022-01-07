@@ -5,6 +5,7 @@
 * 3x M2x10 Flat Countersunk Head Screw 
 * 3x 692-2Z Bearing (d=2mm, D=6mm, B=3mm) I recommend buying 10 pieces and choosing those rollers that produce the least vibration. 
 * 3x M2 Threaded Inserts
+* 8mm Hole flexible motor coupling, to make sanding easier
 * Disk Sander or a similar machine for grinding to a 90° angle
 
 * Onshape account for editing  the documents 

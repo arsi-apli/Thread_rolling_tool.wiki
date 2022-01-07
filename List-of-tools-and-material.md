@@ -5,6 +5,7 @@
 * 3x M2x10 Flat Countersunk Head Screw 
 * 3x 692-2Z Bearing (d=2mm, D=6mm, B=3mm)
 * 3x M2 Threaded Inserts
+* Disk Sander or a similar machine for grinding to a 90° angle
 
 * Onshape account for editing  the documents 
 

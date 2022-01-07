@@ -37,3 +37,5 @@ And now let's grind the roller all the way to the bearing. A flexible motor coup
 
 And the roller is done.
 
+And here's my [customizable roller mount](https://cad.onshape.com/documents/405a72c6280f1ac7072ccd90/w/9ba4c661bd87dfb793691fa5/e/517d22c02525458fb2784dad?renderMode=0&uiState=61d873066e31e814d5b4651a) version. 
+
